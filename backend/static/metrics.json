@@ -1,0 +1,188 @@
+{
+    "dataset": {
+        "total_emails": 5728,
+        "spam_count": 1368,
+        "ham_count": 4360,
+        "spam_percentage": 23.88,
+        "ham_percentage": 76.12,
+        "avg_length": 1556.77
+    },
+    "models": {
+        "naive_bayes": {
+            "accuracy": 0.981675392670157,
+            "precision": 0.9855595667870036,
+            "recall": 0.9413793103448276,
+            "f1": 0.9629629629629629
+        },
+        "svm": {
+            "accuracy": 0.9930191972076788,
+            "precision": 0.993006993006993,
+            "recall": 0.9793103448275862,
+            "f1": 0.9861111111111112
+        }
+    },
+    "top_spam_features": [
+        {
+            "word": "click",
+            "weight": 1.606125385701844
+        },
+        {
+            "word": "life",
+            "weight": 1.45454475485107
+        },
+        {
+            "word": "sex",
+            "weight": 1.4343640570934548
+        },
+        {
+            "word": "love",
+            "weight": 1.3945523225107204
+        },
+        {
+            "word": "death",
+            "weight": 1.3071648492110963
+        },
+        {
+            "word": "software",
+            "weight": 1.2790085057742424
+        },
+        {
+            "word": "http",
+            "weight": 1.2546839455090268
+        },
+        {
+            "word": "man",
+            "weight": 1.2494087613035647
+        },
+        {
+            "word": "account",
+            "weight": 1.2346335841073657
+        },
+        {
+            "word": "free",
+            "weight": 1.2270801699406986
+        },
+        {
+            "word": "penis",
+            "weight": 1.2126842245104854
+        },
+        {
+            "word": "de",
+            "weight": 1.1885303361567794
+        },
+        {
+            "word": "solicitation",
+            "weight": 1.1728585834366536
+        },
+        {
+            "word": "survey",
+            "weight": 1.161591166604095
+        },
+        {
+            "word": "viagra",
+            "weight": 1.1572159184818271
+        },
+        {
+            "word": "online",
+            "weight": 1.0927791964941838
+        },
+        {
+            "word": "professional",
+            "weight": 1.0905631081557865
+        },
+        {
+            "word": "claim",
+            "weight": 1.074838393458752
+        },
+        {
+            "word": "guide",
+            "weight": 1.0718611834870688
+        },
+        {
+            "word": "stock",
+            "weight": 1.0694650911073567
+        }
+    ],
+    "top_ham_features": [
+        {
+            "word": "enron",
+            "weight": -3.5360960216615442
+        },
+        {
+            "word": "vince",
+            "weight": -3.157653445291315
+        },
+        {
+            "word": "energy",
+            "weight": -1.9163769293494666
+        },
+        {
+            "word": "thanks",
+            "weight": -1.6931166846411505
+        },
+        {
+            "word": "would",
+            "weight": -1.6584102305696746
+        },
+        {
+            "word": "research",
+            "weight": -1.635674316723826
+        },
+        {
+            "word": "password",
+            "weight": -1.5627607703418014
+        },
+        {
+            "word": "kaminski",
+            "weight": -1.3869352091228526
+        },
+        {
+            "word": "network",
+            "weight": -1.3651845086911594
+        },
+        {
+            "word": "houston",
+            "weight": -1.251420593671589
+        },
+        {
+            "word": "subscription",
+            "weight": -1.2022104360729782
+        },
+        {
+            "word": "question",
+            "weight": -1.1788946045528057
+        },
+        {
+            "word": "article",
+            "weight": -1.1749455214493225
+        },
+        {
+            "word": "model",
+            "weight": -1.1082477025416777
+        },
+        {
+            "word": "employee",
+            "weight": -1.0956235399543994
+        },
+        {
+            "word": "reactionsnet",
+            "weight": -1.0870498654438547
+        },
+        {
+            "word": "risk",
+            "weight": -1.0835124272389314
+        },
+        {
+            "word": "edu",
+            "weight": -1.0625009623408308
+        },
+        {
+            "word": "file",
+            "weight": -1.0621588017066044
+        },
+        {
+            "word": "license",
+            "weight": -1.0432774735704622
+        }
+    ]
+}
